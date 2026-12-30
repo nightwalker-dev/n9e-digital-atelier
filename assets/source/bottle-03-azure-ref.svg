@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+      <defs>
+        <radialGradient id="bg" cx="50%" cy="55%" r="65%">
+          <stop offset="0%" stop-color="#102C5E" />
+          <stop offset="50%" stop-color="#081226" />
+          <stop offset="100%" stop-color="#0A0A0A" />
+        </radialGradient>
+        <linearGradient id="azureGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#0D1F45" />
+          <stop offset="55%" stop-color="#163870" />
+          <stop offset="85%" stop-color="#3A6EC4" />
+          <stop offset="100%" stop-color="#B8D0F4" />
+        </linearGradient>
+      </defs>
+      <rect width="1080" height="1920" fill="url(#bg)" />
+      <!-- Cylindrical Midnight-to-Clear Bottle -->
+      <rect x="415" y="830" width="250" height="410" rx="28" fill="url(#azureGlass)" stroke="#6FA3F7" stroke-opacity="0.4" stroke-width="2" />
+      <!-- Clear Optical Glass Base -->
+      <rect x="415" y="1180" width="250" height="60" rx="18" fill="#DCE8FA" fill-opacity="0.35" />
+      <!-- Black Ribbed Cylindrical Cap -->
+      <rect x="476" y="680" width="128" height="148" rx="10" fill="#101216" stroke="#94B4E0" stroke-opacity="0.35" />
+      <line x1="476" y1="720" x2="604" y2="720" stroke="#2C323D" stroke-width="4" />
+      <line x1="476" y1="760" x2="604" y2="760" stroke="#2C323D" stroke-width="4" />
+      <line x1="476" y1="800" x2="604" y2="800" stroke="#2C323D" stroke-width="4" />
+    </svg>

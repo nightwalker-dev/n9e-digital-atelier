@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-10-18T15:54:00.000Z",
+  "mode": "active-mp4",
+  "clips": {
+    "hero": {
+      "id": "hero",
+      "slot": "HERO",
+      "aspectRatio": "16:9",
+      "posterUrl": "/video/posters/hero-lineup.jpg",
+      "mp4Url": "/video/hero-lineup.mp4",
+      "webmUrl": null,
+      "status": "ready",
+      "colorWorld": "#C89B3C"
+    },
+    "variant-01-ember": {
+      "id": "variant-01-ember",
+      "slot": "VARIANT_01",
+      "aspectRatio": "16:9",
+      "posterUrl": "/video/posters/no-01-ember.jpg",
+      "mp4Url": "/video/no-01-ember.mp4",
+      "webmUrl": null,
+      "status": "ready",
+      "colorWorld": "#D83A18"
+    },
+    "variant-02-noir": {
+      "id": "variant-02-noir",
+      "slot": "VARIANT_02",
+      "aspectRatio": "16:9",
+      "posterUrl": "/video/posters/no-02-noir.jpg",
+      "mp4Url": "/video/no-02-noir.mp4",
+      "webmUrl": null,
+      "status": "ready",
+      "colorWorld": "#18181C"
+    },
+    "variant-03-azure": {
+      "id": "variant-03-azure",
+      "slot": "VARIANT_03",
+      "aspectRatio": "16:9",
+      "posterUrl": "/video/posters/no-03-azure.jpg",
+      "mp4Url": "/video/no-03-azure.mp4",
+      "webmUrl": null,
+      "status": "ready",
+      "colorWorld": "#104E9E"
+    },
+    "variant-04-verdant": {
+      "id": "variant-04-verdant",
+      "slot": "VARIANT_04",
+      "aspectRatio": "16:9",
+      "posterUrl": "/video/posters/no-04-verdant.jpg",
+      "mp4Url": "/video/no-04-verdant.mp4",
+      "webmUrl": null,
+      "status": "ready",
+      "colorWorld": "#0D7058"
+    },
+    "gift-box": {
+      "id": "gift-box",
+      "slot": "GIFT_BOX",
+      "aspectRatio": "16:9",
+      "posterUrl": "/video/posters/gift-box-1080p.jpg",
+      "mp4Url": "/video/gift-box-opening-1080p.mp4",
+      "webmUrl": null,
+      "status": "ready",
+      "colorWorld": "#C89B3C"
+    }
+  }
+}

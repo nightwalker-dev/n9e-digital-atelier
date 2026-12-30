@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" width="1200" height="1600">
+  <defs>
+    <filter id="mistNoise404">
+      <feTurbulence type="fractalNoise" baseFrequency="0.005 0.009" numOctaves="4" seed="404"/>
+      <feColorMatrix type="saturate" values="0.2"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.22"/>
+      </feComponentTransfer>
+    </filter>
+    <radialGradient id="causticA404" cx="52%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#199E7B" stop-opacity="0.34"/>
+      <stop offset="42%" stop-color="#0D7058" stop-opacity="0.22"/>
+      <stop offset="78%" stop-color="#04241C" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1600" fill="#050505"/>
+  <rect width="1200" height="1600" fill="url(#causticA404)"/>
+  <rect width="1200" height="1600" filter="url(#mistNoise404)"/>
+</svg>

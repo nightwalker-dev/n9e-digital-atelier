@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="emberGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F2A922"/>
+      <stop offset="32%" stop-color="#E66018"/>
+      <stop offset="72%" stop-color="#D83A18"/>
+      <stop offset="94%" stop-color="#7D1105"/>
+      <stop offset="100%" stop-color="#3E0702"/>
+    </linearGradient>
+    <radialGradient id="ballCap" cx="36%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#4A4A52"/>
+      <stop offset="22%" stop-color="#1E1E24"/>
+      <stop offset="70%" stop-color="#08080A"/>
+      <stop offset="100%" stop-color="#020203"/>
+    </radialGradient>
+    <linearGradient id="glassSpec" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="18%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="85%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFD28A" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <!-- Neck Collar -->
+  <rect x="174" y="166" width="52" height="24" rx="3" fill="#141417" stroke="#2D2D35" stroke-width="1"/>
+  <!-- Glossy Black Spherical Ball Cap -->
+  <circle cx="200" cy="112" r="62" fill="url(#ballCap)"/>
+  <ellipse cx="178" cy="86" rx="18" ry="10" transform="rotate(-24 178 86)" fill="#FFFFFF" opacity="0.28"/>
+  <!-- Rounded Apothecary Glass Body -->
+  <rect x="102" y="186" width="196" height="334" rx="54" fill="url(#emberGlass)" stroke="#F5B041" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Internal Liquid Meniscus & Heavy Glass Base -->
+  <path d="M112,482 Q200,498 288,482 L284,504 Q200,516 116,504 Z" fill="#420602" opacity="0.78"/>
+  <!-- Left & Right Specular Highlights -->
+  <rect x="108" y="194" width="184" height="318" rx="48" fill="url(#glassSpec)"/>
+  
+  <g transform="translate(200, 348)" text-anchor="middle" fill="#F6D386">
+    <text y="-44" font-family="Inter, sans-serif" font-size="8.5" font-weight="500" letter-spacing="4.2" opacity="0.92">SCENT NO.</text>
+    <text y="4" font-family="Instrument Serif, Georgia, serif" font-size="52" font-weight="600" letter-spacing="2">N9E</text>
+    <text y="24" font-family="Inter, sans-serif" font-size="9" font-weight="500" letter-spacing="4.8">FRAGRANCE</text>
+    <rect x="-46" y="34" width="92" height="14" rx="1" fill="none" stroke="#F6D386" stroke-width="0.8" opacity="0.75"/>
+    <text y="44" font-family="Inter, sans-serif" font-size="6.8" font-weight="500" letter-spacing="2.6">EAU DE PARFUM</text>
+    <text y="64" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" letter-spacing="2">50ml</text>
+  </g>
+
+</svg>

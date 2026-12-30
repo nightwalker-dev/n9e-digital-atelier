@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="creamTissue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F1E7"/>
+      <stop offset="55%" stop-color="#F3EDE2"/>
+      <stop offset="100%" stop-color="#E6DEC8"/>
+    </linearGradient>
+    <linearGradient id="grosgrain" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#19191C"/>
+      <stop offset="50%" stop-color="#0B0B0D"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#creamTissue)"/>
+  <path d="M0,430 C360,415 840,445 1200,425 L1200,485 C840,505 360,475 0,490 Z" fill="url(#grosgrain)"/>
+  <path d="M0,432 C360,417 840,447 1200,427" stroke="#C89B3C" stroke-width="1" stroke-opacity="0.45" fill="none"/>
+</svg>

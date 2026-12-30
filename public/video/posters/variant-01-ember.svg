@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+      <defs>
+        <radialGradient id="bg" cx="50%" cy="55%" r="65%">
+          <stop offset="0%" stop-color="#4A0E06" />
+          <stop offset="45%" stop-color="#1C0805" />
+          <stop offset="100%" stop-color="#0A0A0A" />
+        </radialGradient>
+        <linearGradient id="emberGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#E08A1E" />
+          <stop offset="35%" stop-color="#D44A16" />
+          <stop offset="75%" stop-color="#C82814" />
+          <stop offset="100%" stop-color="#5E0803" />
+        </linearGradient>
+        <radialGradient id="ballCap" cx="35%" cy="30%" r="65%">
+          <stop offset="0%" stop-color="#444448" />
+          <stop offset="25%" stop-color="#161618" />
+          <stop offset="100%" stop-color="#050506" />
+        </radialGradient>
+        <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="45" />
+        </filter>
+      </defs>
+      <rect width="1080" height="1920" fill="url(#bg)" />
+      <ellipse cx="540" cy="1220" rx="340" ry="90" fill="#C82814" opacity="0.35" filter="url(#glow)" />
+      <!-- Podium Base -->
+      <ellipse cx="540" cy="1270" rx="250" ry="55" fill="#141416" stroke="#C89B3C" stroke-opacity="0.3" />
+      <ellipse cx="540" cy="1240" rx="235" ry="48" fill="#EAE6DF" />
+      <!-- Rounded Apothecary Bottle Body -->
+      <rect x="395" y="840" width="290" height="390" rx="68" fill="url(#emberGlass)" stroke="#E2B857" stroke-opacity="0.35" stroke-width="2" />
+      <!-- Neck -->
+      <rect x="482" y="795" width="116" height="50" rx="12" fill="#E08A1E" stroke="#C89B3C" stroke-opacity="0.5" />
+      <!-- Glossy Black Spherical Cap -->
+      <circle cx="540" cy="690" r="118" fill="url(#ballCap)" />
+      <ellipse cx="502" cy="650" rx="26" ry="14" transform="rotate(-25 502 650)" fill="#FFFFFF" opacity="0.28" />
+    </svg>

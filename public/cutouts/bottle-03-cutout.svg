@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="azureCylinder" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0A2E6E"/>
+      <stop offset="28%" stop-color="#104E9E"/>
+      <stop offset="64%" stop-color="#1E78D6"/>
+      <stop offset="86%" stop-color="#A8C7E8"/>
+      <stop offset="100%" stop-color="#E4EFFA"/>
+    </linearGradient>
+    <linearGradient id="cylHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="20%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="82%" stop-color="#051938" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <!-- Horizontally Ribbed Cylindrical Black Cap -->
+  <rect x="160" y="72" width="80" height="106" rx="8" fill="#101014" stroke="#2D2D36" stroke-width="1.2"/>
+  <g stroke="#2F2F38" stroke-width="2">
+    <line x1="162" y1="88" x2="238" y2="88"/>
+    <line x1="162" y1="102" x2="238" y2="102"/>
+    <line x1="162" y1="116" x2="238" y2="116"/>
+    <line x1="162" y1="130" x2="238" y2="130"/>
+    <line x1="162" y1="144" x2="238" y2="144"/>
+    <line x1="162" y1="158" x2="238" y2="158"/>
+  </g>
+  <!-- Tall Cylindrical Glass Body -->
+  <rect x="116" y="178" width="168" height="342" rx="22" fill="url(#azureCylinder)" stroke="#7FB3E6" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Thick Clear Crystal Base -->
+  <path d="M118,476 Q200,466 282,476 L282,504 Q200,518 118,504 Z" fill="#D8E6F5" opacity="0.65"/>
+  <rect x="120" y="182" width="160" height="334" rx="18" fill="url(#cylHighlight)"/>
+  
+  <g transform="translate(200, 342)" text-anchor="middle" fill="#E8C574">
+    <text y="-44" font-family="Inter, sans-serif" font-size="8.5" font-weight="500" letter-spacing="4.2" opacity="0.92">SCENT NO.</text>
+    <text y="4" font-family="Instrument Serif, Georgia, serif" font-size="52" font-weight="600" letter-spacing="2">N9E</text>
+    <text y="24" font-family="Inter, sans-serif" font-size="9" font-weight="500" letter-spacing="4.8">FRAGRANCE</text>
+    <rect x="-46" y="34" width="92" height="14" rx="1" fill="none" stroke="#E8C574" stroke-width="0.8" opacity="0.75"/>
+    <text y="44" font-family="Inter, sans-serif" font-size="6.8" font-weight="500" letter-spacing="2.6">EAU DE PARFUM</text>
+    <text y="64" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" letter-spacing="2">50ml</text>
+  </g>
+
+</svg>

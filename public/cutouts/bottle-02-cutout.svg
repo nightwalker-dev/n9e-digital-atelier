@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="noirMatte" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B2B33"/>
+      <stop offset="38%" stop-color="#18181C"/>
+      <stop offset="82%" stop-color="#0D0D10"/>
+      <stop offset="100%" stop-color="#060608"/>
+    </linearGradient>
+    <linearGradient id="goldCollar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8F6B24"/>
+      <stop offset="50%" stop-color="#E5BE67"/>
+      <stop offset="100%" stop-color="#8F6B24"/>
+    </linearGradient>
+  </defs>
+  <!-- Stepped Rectangular T-Cap -->
+  <rect x="142" y="78" width="116" height="58" rx="4" fill="#141418" stroke="#2E2E36" stroke-width="1.2"/>
+  <rect x="164" y="136" width="72" height="36" rx="2" fill="#0E0E12" stroke="#25252C" stroke-width="1"/>
+  <rect x="172" y="172" width="56" height="14" fill="url(#goldCollar)"/>
+  <!-- Matte Black Chamfered Rectangular Body -->
+  <polygon points="104,186 296,186 308,202 308,506 294,520 106,520 92,506 92,202" fill="url(#noirMatte)" stroke="#34343D" stroke-width="1.5"/>
+  <!-- Inner Bevel Frame -->
+  <rect x="108" y="202" width="184" height="302" rx="3" fill="none" stroke="#C89B3C" stroke-opacity="0.28" stroke-width="1"/>
+  
+  <g transform="translate(200, 348)" text-anchor="middle" fill="#D5AA4E">
+    <text y="-44" font-family="Inter, sans-serif" font-size="8.5" font-weight="500" letter-spacing="4.2" opacity="0.92">SCENT NO.</text>
+    <text y="4" font-family="Instrument Serif, Georgia, serif" font-size="52" font-weight="600" letter-spacing="2">N9E</text>
+    <text y="24" font-family="Inter, sans-serif" font-size="9" font-weight="500" letter-spacing="4.8">FRAGRANCE</text>
+    <rect x="-46" y="34" width="92" height="14" rx="1" fill="none" stroke="#D5AA4E" stroke-width="0.8" opacity="0.75"/>
+    <text y="44" font-family="Inter, sans-serif" font-size="6.8" font-weight="500" letter-spacing="2.6">EAU DE PARFUM</text>
+    <text y="64" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" letter-spacing="2">50ml</text>
+  </g>
+
+</svg>

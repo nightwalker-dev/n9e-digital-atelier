@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+      <defs>
+        <radialGradient id="bg" cx="50%" cy="55%" r="65%">
+          <stop offset="0%" stop-color="#0F4D3E" />
+          <stop offset="50%" stop-color="#061B16" />
+          <stop offset="100%" stop-color="#0A0A0A" />
+        </radialGradient>
+        <linearGradient id="verdantGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#5EC4A8" stop-opacity="0.75" />
+          <stop offset="50%" stop-color="#238C72" stop-opacity="0.85" />
+          <stop offset="100%" stop-color="#0F4537" stop-opacity="0.95" />
+        </linearGradient>
+      </defs>
+      <rect width="1080" height="1920" fill="url(#bg)" />
+      <!-- Chamfered Emerald Rectangular Glass -->
+      <polygon points="415,850 665,850 690,875 690,1225 665,1250 415,1250 390,1225 390,875" fill="url(#verdantGlass)" stroke="#5EC4A8" stroke-opacity="0.6" stroke-width="3" />
+      <!-- Gold Neck Collar -->
+      <rect x="478" y="810" width="124" height="40" rx="6" fill="#C89B3C" />
+      <!-- Faceted Black & Crystal Crown Cap -->
+      <polygon points="478,810 445,705 495,665 540,652 585,665 635,705 602,810" fill="#141817" stroke="#A7E8D6" stroke-opacity="0.65" stroke-width="2" />
+    </svg>

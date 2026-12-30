@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="verdantGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#199E7B"/>
+      <stop offset="45%" stop-color="#0D7058"/>
+      <stop offset="88%" stop-color="#063B2E"/>
+      <stop offset="100%" stop-color="#032018"/>
+    </linearGradient>
+    <linearGradient id="goldNeck" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A7223"/>
+      <stop offset="50%" stop-color="#E6C16A"/>
+      <stop offset="100%" stop-color="#9A7223"/>
+    </linearGradient>
+  </defs>
+  <!-- Faceted Black Crystal Crown Cap -->
+  <polygon points="154,68 246,68 268,108 236,158 164,158 132,108" fill="#121417" stroke="#5A626A" stroke-width="1.4"/>
+  <polygon points="154,68 200,68 200,158 164,158 132,108" fill="#23272D" opacity="0.55"/>
+  <polygon points="178,74 222,74 232,154 168,154" fill="#0B0C0E" opacity="0.75"/>
+  <!-- Gold Neck Collar -->
+  <rect x="168" y="158" width="64" height="26" rx="3" fill="url(#goldNeck)"/>
+  <!-- Emerald-Teal Chamfered Rectangular Glass Body -->
+  <polygon points="112,184 288,184 302,200 302,504 286,520 114,520 98,504 98,200" fill="url(#verdantGlass)" stroke="#48C9A9" stroke-opacity="0.4" stroke-width="1.5"/>
+  <!-- Inner Facet Reflection -->
+  <rect x="114" y="200" width="172" height="296" rx="4" fill="none" stroke="#85E3C8" stroke-opacity="0.28" stroke-width="1.2"/>
+  
+  <g transform="translate(200, 348)" text-anchor="middle" fill="#E6C26E">
+    <text y="-44" font-family="Inter, sans-serif" font-size="8.5" font-weight="500" letter-spacing="4.2" opacity="0.92">SCENT NO.</text>
+    <text y="4" font-family="Instrument Serif, Georgia, serif" font-size="52" font-weight="600" letter-spacing="2">N9E</text>
+    <text y="24" font-family="Inter, sans-serif" font-size="9" font-weight="500" letter-spacing="4.8">FRAGRANCE</text>
+    <rect x="-46" y="34" width="92" height="14" rx="1" fill="none" stroke="#E6C26E" stroke-width="0.8" opacity="0.75"/>
+    <text y="44" font-family="Inter, sans-serif" font-size="6.8" font-weight="500" letter-spacing="2.6">EAU DE PARFUM</text>
+    <text y="64" font-family="Inter, sans-serif" font-size="9.5" font-weight="500" letter-spacing="2">50ml</text>
+  </g>
+
+</svg>

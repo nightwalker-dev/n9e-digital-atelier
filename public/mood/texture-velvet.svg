@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <defs>
+    <filter id="velvetGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.06"/>
+      </feComponentTransfer>
+    </filter>
+    <radialGradient id="sheen" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#141312"/>
+      <stop offset="55%" stop-color="#080809"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#sheen)"/>
+  <rect width="1200" height="1200" filter="url(#velvetGrain)"/>
+</svg>
