@@ -30,3 +30,12 @@ To build for production:
 ```bash
 npm run build
 ```
+
+---
+
+<div align="center">
+
+**Tags & Hashtags:**
+`#everythingaddyourself` `#digitalatelier` `#vite` `#typescript` `#geminiapi` `#veo`
+
+</div>
